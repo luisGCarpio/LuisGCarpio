@@ -66,9 +66,9 @@ Backend Engineering · System Design · Application Security · Infrastructure �
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisGCarpio/LuisGCarpio/main/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luisGCarpio/LuisGCarpio/main/github-snake.svg">
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/luisGCarpio/LuisGCarpio/main/github-snake-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisGCarpio/LuisGCarpio/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luisGCarpio/LuisGCarpio/output/github-snake.svg">
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/luisGCarpio/LuisGCarpio/output/github-snake-dark.svg" width="100%">
   </picture>
 </div>
 
