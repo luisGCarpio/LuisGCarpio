@@ -81,8 +81,8 @@ Backend Engineering · System Design · Application Security · Infrastructure �
 ```
 
 ```text
-PING contacto.network (luistraad@gmail.com): 56 data bytes
-64 bytes from luisGCarpio: icmp_seq=1 ttl=64 time=0.042 ms
+PING contacto.network (luistraad@gmail.com): 67 data bytes
+67 bytes from luisGCarpio: icmp_seq=1 ttl=64 time=0.067 ms
 
 --- estadisticas de ping ---
 1 paquetes transmitidos, 1 recibidos, 0.0% perdida de paquetes
